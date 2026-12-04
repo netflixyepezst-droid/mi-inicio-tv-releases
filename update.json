@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "2.2",
+  "versionCode": 5,
+  "versionName": "2.2.1",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Asistente de IA (Gemini), la destacada no rota mientras miras \"Ver ahora\", fondo de Bing en todas las pantallas."
+  "notas": "Vuelve solo a Mi Inicio después de actualizar o encender el TV."
 }
