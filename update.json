@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.5",
+  "versionCode": 15,
+  "versionName": "2.5.1",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Mucho más fluido en Chromecast HD."
+  "notas": "Más fluidez en todas las pantallas y botón de Asistente del control."
 }
