@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.3.2",
+  "versionCode": 12,
+  "versionName": "2.4",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "El saludo de bienvenida sale siempre al encender."
+  "notas": "Pantalla de apps rediseñada y mucho más rápida."
 }
