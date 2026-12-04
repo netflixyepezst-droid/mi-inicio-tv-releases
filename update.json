@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.4",
+  "versionCode": 13,
+  "versionName": "2.4.1",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Pantalla de apps rediseñada y mucho más rápida."
+  "notas": "Ajustes visuales del inicio."
 }
