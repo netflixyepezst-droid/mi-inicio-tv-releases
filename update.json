@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.5.1",
+  "versionCode": 16,
+  "versionName": "2.5.2",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Más fluidez en todas las pantallas y botón de Asistente del control."
+  "notas": "Más fluidez en todas las pantallas."
 }
