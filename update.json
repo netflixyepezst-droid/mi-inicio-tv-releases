@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "2.2.4",
+  "versionCode": 9,
+  "versionName": "2.3",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Aviso si el botón Inicio se desconecta."
+  "notas": "Protector dinámico: fotos según la festividad, el versículo y la hora del día."
 }
