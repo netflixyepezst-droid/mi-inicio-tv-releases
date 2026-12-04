@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.3",
+  "versionCode": 10,
+  "versionName": "2.3.1",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Protector dinámico: fotos según la festividad, el versículo y la hora del día."
+  "notas": "Protector dinámico sin clave: fotos de Wikimedia según la festividad, el versículo y la hora."
 }
