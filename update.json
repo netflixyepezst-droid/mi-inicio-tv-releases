@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "2.2.3",
+  "versionCode": 8,
+  "versionName": "2.2.4",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Asistente: micrófono del control remoto y respuestas más rápidas."
+  "notas": "Aviso si el botón Inicio se desconecta."
 }
