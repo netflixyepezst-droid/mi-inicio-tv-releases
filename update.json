@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2.2.1",
+  "versionCode": 7,
+  "versionName": "2.2.3",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Vuelve solo a Mi Inicio después de actualizar o encender el TV."
+  "notas": "Asistente: micrófono del control remoto y respuestas más rápidas."
 }
