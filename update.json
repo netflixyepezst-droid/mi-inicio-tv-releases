@@ -1,6 +1,6 @@
 {
   "versionCode": 16,
-  "versionName": "2.5.2",
+  "versionName": "2.6",
   "apk": "https://raw.githubusercontent.com/netflixyepezst-droid/mi-inicio-tv-releases/main/MiInicio.apk",
-  "notas": "Más fluidez en todas las pantallas."
+  "notas": "Modo noche, rutinas del asistente y recomendaciones que aprenden de lo que ves."
 }
